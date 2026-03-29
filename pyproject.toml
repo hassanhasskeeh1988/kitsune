@@ -89,7 +89,7 @@ dockerflow = "^2022.8.0"
 google-analytics-data = "0.18.7"
 pyparsing = "3.1.2"
 django-silk = "^5.1.0"
-requests = "^2.32.3"
+requests = "^2.32.4"
 fuzzywuzzy = "^0.18.0"
 
 [tool.poetry.group.dev.dependencies]
